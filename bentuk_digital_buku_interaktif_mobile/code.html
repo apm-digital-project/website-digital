@@ -1,0 +1,610 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APM Digital — Edisi Buku Interaktif (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#EA580C',
+        'brand-green': '#15803D',
+        'mint-mist': '#F2F7F5',
+        'light-primary': '#00652C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#15803D',
+        'light-on-primary-container': '#D3FFD5',
+        'light-secondary': '#A73A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD651E',
+        'light-on-secondary-container': '#571A00',
+        'light-tertiary': '#97344A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B64C62',
+        'light-on-tertiary-container': '#FFF1F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF2',
+        'light-on-background': '#181D17',
+        'light-surface': '#F6FBF2',
+        'light-surface-dim': '#D6DCD3',
+        'light-surface-bright': '#F6FBF2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5EC',
+        'light-surface-container': '#EAEFE6',
+        'light-surface-container-high': '#E4EAE1',
+        'light-surface-container-highest': '#DFE4DB',
+        'light-on-surface': '#181D17',
+        'light-surface-variant': '#DAE6D7',
+        'light-on-surface-variant': '#3F493F',
+        'light-outline': '#6F7A6E',
+        'light-outline-variant': '#BECABC',
+        'light-inverse-surface': '#2C322C',
+        'light-inverse-on-surface': '#EDF2E9',
+        'light-inverse-primary': '#79DB8D',
+        'dark-primary': '#79DB8D',
+        'dark-on-primary': '#003916',
+        'dark-primary-container': '#15803D',
+        'dark-on-primary-container': '#D3FFD5',
+        'dark-secondary': '#FFB599',
+        'dark-on-secondary': '#5A1C00',
+        'dark-secondary-container': '#F66018',
+        'dark-on-secondary-container': '#320C00',
+        'dark-tertiary': '#FFB2BD',
+        'dark-on-tertiary': '#630A25',
+        'dark-tertiary-container': '#B64C62',
+        'dark-on-tertiary-container': '#FFF1F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1510',
+        'dark-on-background': '#DFE4DB',
+        'dark-surface': '#0F1510',
+        'dark-surface-dim': '#0F1510',
+        'dark-surface-bright': '#353B34',
+        'dark-surface-container-lowest': '#0A0F0A',
+        'dark-surface-container-low': '#181D17',
+        'dark-surface-container': '#1B211B',
+        'dark-surface-container-high': '#262B26',
+        'dark-surface-container-highest': '#313630',
+        'dark-on-surface': '#DFE4DB',
+        'dark-surface-variant': '#3F493F',
+        'dark-on-surface-variant': '#BECABC',
+        'dark-outline': '#889487',
+        'dark-outline-variant': '#3F493F',
+        'dark-inverse-surface': '#DFE4DB',
+        'dark-inverse-on-surface': '#2C322C',
+        'dark-inverse-primary': '#006D30',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Unbounded"', 'sans-serif'],
+        'headline': ['"Unbounded"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Fira Code"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'graphic-morph': '400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'graphic-morph': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'graphic-morph': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    .mobile-book-stage {
+      perspective: 1800px;
+      touch-action: pan-y;
+      user-select: none;
+    }
+    .mobile-spine-shadow {
+      background: linear-gradient(90deg, rgba(24,29,23,0.12) 0%, rgba(24,29,23,0.03) 6%, rgba(24,29,23,0) 14%);
+    }
+    .mobile-paper-stack {
+      box-shadow:
+        3px 0 0 0 #F0F5EC,
+        4px 0 0 0 #BECABC,
+        7px 0 0 0 #EAEFE6,
+        8px 0 0 0 #BECABC,
+        8px 10px 20px -6px rgba(24, 29, 23, 0.14);
+    }
+    .mobile-flip-leaf {
+      transform-style: preserve-3d;
+      transform-origin: left center;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      backface-visibility: hidden;
+    }
+    .mobile-flip-leaf.is-dragging {
+      transition: none;
+    }
+    .corner-curl {
+      background: linear-gradient(135deg, transparent 50%, #E4EAE1 50%, #FFFFFF 70%, #D3E0D1 100%);
+      box-shadow: -2px -2px 5px rgba(24,29,23,0.12);
+    }
+  </style>
+</head>
+<body class="bg-light-surface-container text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Compact Mobile Book Header -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest/95 border-b border-light-outline-variant">
+      <div class="px-gutter-md py-gutter-xs border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">BUKU FISIK INTERAKTIF</span>
+        <span id="mobile-folio" class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">HAL. 01 / 07</span>
+      </div>
+      <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+        <a href="../landing-page-mobile/BentukDigitalMobile.html" class="inline-flex items-center gap-gutter-sm rounded">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="30" height="30" rx="7" fill="#00652C"></rect>
+            <circle cx="26" cy="6.5" r="2.2" fill="#EA580C"></circle>
+            <path d="M5.5 21.5L8.5 11.5L11.5 21.5M6.7 18.2H10.3" stroke="#F6FBF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M14 21.5V11.5H17C18.6 11.5 19.5 12.4 19.5 13.9C19.5 15.4 18.6 16.3 17 16.3H14" stroke="#F6FBF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M22 21.5V11.5L24.5 16.5L27 11.5V21.5" stroke="#F6FBF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span class="font-headline text-title-md text-light-on-surface tracking-tight whitespace-nowrap" data-design-text-token="title-md">APM Digital</span>
+        </a>
+        <a href="https://wa.me/6287793887453?text=Halo%20APM%20Digital%2C%20saya%20ingin%20konsultasi%20pembuatan%20AppWeb%20dan%20Mobile%20App" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg shrink-0 whitespace-nowrap" data-design-text-token="label-lg">Konsultasi</a>
+      </div>
+    </header>
+
+    <!-- Physical Book Stage -->
+    <main class="flex-1 px-gutter-sm py-gutter-sm flex flex-col gap-gutter-sm">
+      <div class="flex items-center justify-center gap-gutter-xs text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-[16px] text-light-secondary" aria-hidden="true">swipe</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">GESER HALAMAN KE KIRI / KANAN</span>
+      </div>
+
+      <div id="mobile-book-stage" class="mobile-book-stage relative flex-1 mr-gutter-xs">
+
+        <!-- PAGE 1: SAMPUL -->
+        <article data-page="0" class="mobile-page relative bg-light-surface-container-lowest border border-light-outline-variant rounded-r-md mobile-paper-stack p-gutter-lg min-h-[540px] flex flex-col justify-between gap-gutter-md overflow-hidden">
+          <div class="pointer-events-none absolute inset-0 mobile-spine-shadow" aria-hidden="true"></div>
+          <div class="relative z-10 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">HAL. 01 • SAMPUL DEPAN</span>
+            <h1 class="font-display text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">
+              Aplikasi Web &amp; Mobile Dengan Desain Modern
+            </h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Produk digital dengan efek grafis interaktif dan performa tinggi untuk bisnis Anda.
+            </p>
+            <div class="rounded-md overflow-hidden border border-light-outline-variant mt-gutter-xs">
+              <img src="images/image_1.png" alt="Aplikasi Web dan Mobile Modern APM Digital" class="w-full h-44 object-cover">
+            </div>
+          </div>
+          <div class="relative z-10 pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">MULAI RP 3,5 JT</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">GESER →</span>
+          </div>
+          <button type="button" id="mobile-corner-next" aria-label="Balik halaman berikutnya" class="corner-curl absolute bottom-0 right-0 w-9 h-9 rounded-tl-md z-20"></button>
+        </article>
+
+        <!-- PAGE 2: LAB GRAFIS -->
+        <article data-page="1" hidden class="mobile-page relative bg-light-surface-container-lowest border border-light-outline-variant rounded-r-md mobile-paper-stack p-gutter-lg min-h-[540px] flex flex-col justify-between gap-gutter-md overflow-hidden">
+          <div class="pointer-events-none absolute inset-0 mobile-spine-shadow" aria-hidden="true"></div>
+          <div class="relative z-10 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">HAL. 02 • LAB GRAFIS</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Kanvas Gelombang Interaktif</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sentuh kanvas di bawah ini untuk menguji efek grafis real-time 60fps.</p>
+            <div class="relative rounded-md border border-light-outline-variant bg-light-surface overflow-hidden h-56 mt-gutter-xs">
+              <canvas id="mobile-lab-canvas" class="w-full h-full block"></canvas>
+            </div>
+          </div>
+          <div class="relative z-10 pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">← HAL. 01</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">HAL. 03 →</span>
+          </div>
+        </article>
+
+        <!-- PAGE 3: PORTOFOLIO -->
+        <article data-page="2" hidden class="mobile-page relative bg-light-surface-container-lowest border border-light-outline-variant rounded-r-md mobile-paper-stack p-gutter-lg min-h-[540px] flex flex-col justify-between gap-gutter-md overflow-hidden">
+          <div class="pointer-events-none absolute inset-0 mobile-spine-shadow" aria-hidden="true"></div>
+          <div class="relative z-10 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">HAL. 03 • PORTOFOLIO</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Studi Kasus Terpilih</h2>
+            <div class="border border-light-outline-variant rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="images/image_2.png" alt="KasirKilat — Platform POS" class="w-full h-32 object-cover border-b border-light-outline-variant">
+              <div class="p-gutter-sm">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">KasirKilat — Dasbor Ritel</p>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sinkronisasi stok multi-cabang real-time.</p>
+              </div>
+            </div>
+            <div class="border border-light-outline-variant rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="images/image_3.png" alt="LacakLogistik Armada" class="w-full h-32 object-cover border-b border-light-outline-variant">
+              <div class="p-gutter-sm">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">LacakLogistik Armada</p>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Pelacakan rute kurir GPS langsung.</p>
+              </div>
+            </div>
+          </div>
+          <div class="relative z-10 pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">← HAL. 02</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">HAL. 04 →</span>
+          </div>
+        </article>
+
+        <!-- PAGE 4: PAKET LAYANAN -->
+        <article data-page="3" hidden class="mobile-page relative bg-light-surface-container-lowest border border-light-outline-variant rounded-r-md mobile-paper-stack p-gutter-lg min-h-[540px] flex flex-col justify-between gap-gutter-md overflow-hidden">
+          <div class="pointer-events-none absolute inset-0 mobile-spine-shadow" aria-hidden="true"></div>
+          <div class="relative z-10 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">HAL. 04 • TINGKATAN PAKET</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Biaya Mulai Terendah</h2>
+            <div class="border border-light-outline-variant rounded p-gutter-md bg-light-surface-container-low">
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">PAKET DASAR</span>
+              <p class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">Mulai Rp 3,5 Jt</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Web interaktif, responsif &amp; SEO teknis.</p>
+            </div>
+            <div class="rounded p-gutter-md bg-light-primary text-light-on-primary">
+              <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">PAKET MENENGAH</span>
+              <p class="font-headline text-headline-md" data-design-text-token="headline-md">Sesuai Fitur</p>
+              <p class="font-body text-body-md text-light-on-primary-container" data-design-text-token="body-md">Aplikasi Web &amp; Mobile MVP siap rilis.</p>
+            </div>
+            <div class="border border-light-outline-variant rounded p-gutter-md bg-light-surface-container-low">
+              <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">PAKET LANJUTAN</span>
+              <p class="font-headline text-headline-md text-light-primary" data-design-text-token="headline-md">Sesuai Fitur</p>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Ekosistem skala penuh &amp; integrasi sistem.</p>
+            </div>
+          </div>
+          <div class="relative z-10 pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">← HAL. 03</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">HAL. 05 →</span>
+          </div>
+        </article>
+
+        <!-- PAGE 5: KATALOG APPWEB -->
+        <article data-page="4" hidden class="mobile-page relative bg-light-surface-container-lowest border border-light-outline-variant rounded-r-md mobile-paper-stack p-gutter-lg min-h-[540px] flex flex-col justify-between gap-gutter-md overflow-hidden">
+          <div class="pointer-events-none absolute inset-0 mobile-spine-shadow" aria-hidden="true"></div>
+          <div class="relative z-10 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">HAL. 05 • KATALOG APPWEB</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Daftar Produk AppWeb</h2>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="border border-light-outline-variant rounded p-gutter-sm bg-light-surface-container-low">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">01. Landing Page Interaktif</p>
+                <p class="font-body text-body-md text-light-primary" data-design-text-token="body-md">Mulai Rp 3,5 Jt – Rp 10 Jt</p>
+              </div>
+              <div class="border border-light-outline-variant rounded p-gutter-sm bg-light-surface-container-low">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">02. Company Profile &amp; CMS</p>
+                <p class="font-body text-body-md text-light-primary" data-design-text-token="body-md">Mulai Rp 5 Jt – Rp 15 Jt</p>
+              </div>
+              <div class="border border-light-outline-variant rounded p-gutter-sm bg-light-surface-container-low">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">03. Toko Online Commerce</p>
+                <p class="font-body text-body-md text-light-primary" data-design-text-token="body-md">Mulai Rp 8,5 Jt – Sesuai Fitur</p>
+              </div>
+              <div class="border border-light-outline-variant rounded p-gutter-sm bg-light-surface-container-low">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">04. Web App SaaS &amp; Dasbor</p>
+                <p class="font-body text-body-md text-light-primary" data-design-text-token="body-md">Mulai Rp 12 Jt – Sesuai Fitur</p>
+              </div>
+            </div>
+          </div>
+          <div class="relative z-10 pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">← HAL. 04</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">HAL. 06 →</span>
+          </div>
+        </article>
+
+        <!-- PAGE 6: KATALOG MOBILE APP -->
+        <article data-page="5" hidden class="mobile-page relative bg-light-surface-container-lowest border border-light-outline-variant rounded-r-md mobile-paper-stack p-gutter-lg min-h-[540px] flex flex-col justify-between gap-gutter-md overflow-hidden">
+          <div class="pointer-events-none absolute inset-0 mobile-spine-shadow" aria-hidden="true"></div>
+          <div class="relative z-10 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">HAL. 06 • KATALOG MOBILE APP</span>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Daftar Produk Mobile App</h2>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="border border-light-outline-variant rounded p-gutter-sm bg-light-surface-container-low">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">05. Aplikasi Mobile MVP</p>
+                <p class="font-body text-body-md text-light-primary" data-design-text-token="body-md">Mulai Rp 10 Jt – Sesuai Fitur</p>
+              </div>
+              <div class="border border-light-outline-variant rounded p-gutter-sm bg-light-surface-container-low">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">06. E-Commerce &amp; Member</p>
+                <p class="font-body text-body-md text-light-primary" data-design-text-token="body-md">Mulai Rp 14 Jt – Sesuai Fitur</p>
+              </div>
+              <div class="border border-light-outline-variant rounded p-gutter-sm bg-light-surface-container-low">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">07. Kurir &amp; Pelacakan GPS</p>
+                <p class="font-body text-body-md text-light-primary" data-design-text-token="body-md">Mulai Rp 15 Jt – Sesuai Fitur</p>
+              </div>
+              <div class="border border-light-outline-variant rounded p-gutter-sm bg-light-surface-container-low">
+                <p class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">08. Edukasi &amp; Booking App</p>
+                <p class="font-body text-body-md text-light-primary" data-design-text-token="body-md">Mulai Rp 11 Jt – Sesuai Fitur</p>
+              </div>
+            </div>
+          </div>
+          <div class="relative z-10 pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">← HAL. 05</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">HAL. 07 →</span>
+          </div>
+        </article>
+
+        <!-- PAGE 7: ULASAN KLIEN -->
+        <article data-page="6" hidden class="mobile-page relative bg-light-surface-container-lowest border border-light-outline-variant rounded-r-md mobile-paper-stack p-gutter-lg min-h-[540px] flex flex-col justify-between gap-gutter-md overflow-hidden">
+          <div class="pointer-events-none absolute inset-0 mobile-spine-shadow" aria-hidden="true"></div>
+          <div class="relative z-10 flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">HAL. 07 • ULASAN KLIEN</span>
+              <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">★ 4.9 / 5.0</span>
+            </div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Kata Mereka Tentang Layanan Kami</h2>
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="border border-light-outline-variant rounded p-gutter-sm bg-light-surface-container-low flex flex-col gap-gutter-xs">
+                <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">“Efek kanvas halus, konversi pre-order naik 2x lipat.”</p>
+                <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">RAKA P. • LANDING PAGE</span>
+              </div>
+              <div class="border border-light-outline-variant rounded p-gutter-sm bg-light-surface-container-low flex flex-col gap-gutter-xs">
+                <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">“Pelacakan GPS kurir memotong komplain hampir nol.”</p>
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">SINTA M. • KURIR &amp; GPS APP</span>
+              </div>
+              <div class="border border-light-outline-variant rounded p-gutter-sm bg-light-surface-container-low flex flex-col gap-gutter-xs">
+                <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">“Integrasi QRIS mulus dan halaman produk terbuka instan.”</p>
+                <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">DIMAS W. • TOKO ONLINE</span>
+              </div>
+            </div>
+          </div>
+          <div class="relative z-10 pt-gutter-sm border-t border-light-outline-variant flex flex-col gap-gutter-xs">
+            <a href="../reviews-mobile/UlasanLayananMobile.html" class="w-full inline-flex items-center justify-center py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface font-body text-label-lg" data-design-text-token="label-lg">
+              Lihat Semua 6 Ulasan
+            </a>
+            <a href="https://wa.me/6287793887453" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-body text-label-lg" data-design-text-token="label-lg">
+              Chat WA: 087793887453
+            </a>
+          </div>
+        </article>
+
+        <!-- Mobile 3D Flip Leaf Overlay -->
+        <div id="mobile-flip-leaf" hidden class="mobile-flip-leaf pointer-events-none absolute inset-0 z-30 bg-light-surface-container-lowest border border-light-outline-variant rounded-r-md shadow-xl p-gutter-lg flex flex-col justify-between">
+          <span class="font-label text-label-sm text-light-on-surface-variant">MEMBALIK HALAMAN...</span>
+          <div class="h-full my-gutter-md rounded border border-light-outline-variant/60 bg-light-surface-container-low/60"></div>
+          <span class="font-label text-label-sm text-light-primary">APM DIGITAL</span>
+        </div>
+      </div>
+
+      <!-- Bottom Folio Controls -->
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-full px-gutter-md py-gutter-xs flex items-center justify-between gap-gutter-sm">
+        <button id="mobile-prev" type="button" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-on-surface disabled:opacity-40" data-design-text-token="label-lg" disabled>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_left</span>
+          <span>Kiri</span>
+        </button>
+        <div id="mobile-dots" class="flex items-center gap-gutter-xs"><button type="button" aria-label="Halaman 1" class="w-5 h-2 rounded-full bg-light-primary transition-all"></button><button type="button" aria-label="Halaman 2" class="w-2 h-2 rounded-full bg-light-outline-variant transition-all"></button><button type="button" aria-label="Halaman 3" class="w-2 h-2 rounded-full bg-light-outline-variant transition-all"></button><button type="button" aria-label="Halaman 4" class="w-2 h-2 rounded-full bg-light-outline-variant transition-all"></button><button type="button" aria-label="Halaman 5" class="w-2 h-2 rounded-full bg-light-outline-variant transition-all"></button><button type="button" aria-label="Halaman 6" class="w-2 h-2 rounded-full bg-light-outline-variant transition-all"></button></div>
+        <button id="mobile-next" type="button" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary disabled:opacity-40" data-design-text-token="label-lg">
+          <span>Kanan</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+        </button>
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const stage = document.getElementById('mobile-book-stage');
+      const pages = Array.from(document.querySelectorAll('.mobile-page'));
+      const folio = document.getElementById('mobile-folio');
+      const prevBtn = document.getElementById('mobile-prev');
+      const nextBtn = document.getElementById('mobile-next');
+      const dotsWrap = document.getElementById('mobile-dots');
+      const flipLeaf = document.getElementById('mobile-flip-leaf');
+      const cornerNext = document.getElementById('mobile-corner-next');
+
+      let current = 0;
+      let isAnimating = false;
+
+      function renderDots() {
+        dotsWrap.innerHTML = '';
+        pages.forEach((_, idx) => {
+          const dot = document.createElement('button');
+          dot.type = 'button';
+          dot.setAttribute('aria-label', `Halaman ${idx + 1}`);
+          dot.className = idx === current
+            ? 'w-5 h-2 rounded-full bg-light-primary transition-all'
+            : 'w-2 h-2 rounded-full bg-light-outline-variant transition-all';
+          dot.addEventListener('click', () => flipTo(idx));
+          dotsWrap.appendChild(dot);
+        });
+      }
+
+      function updateUI() {
+        pages.forEach((p, idx) => {
+          p.hidden = idx !== current;
+        });
+        folio.textContent = `HAL. 0${current + 1} / 0${pages.length}`;
+        prevBtn.disabled = current === 0;
+        nextBtn.disabled = current === pages.length - 1;
+        renderDots();
+      }
+
+      function flipTo(target) {
+        if (isAnimating || target < 0 || target >= pages.length || target === current) return;
+        const forward = target > current;
+        isAnimating = true;
+
+        flipLeaf.hidden = false;
+        flipLeaf.classList.add('is-dragging');
+        flipLeaf.style.transform = forward ? 'rotateY(0deg)' : 'rotateY(-110deg)';
+
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            flipLeaf.classList.remove('is-dragging');
+            flipLeaf.style.transform = forward ? 'rotateY(-110deg)' : 'rotateY(0deg)';
+          });
+        });
+
+        setTimeout(() => {
+          current = target;
+          updateUI();
+          flipLeaf.hidden = true;
+          isAnimating = false;
+        }, 420);
+      }
+
+      prevBtn.addEventListener('click', () => flipTo(current - 1));
+      nextBtn.addEventListener('click', () => flipTo(current + 1));
+      if (cornerNext) cornerNext.addEventListener('click', () => flipTo(1));
+
+      let startX = null;
+      let dragDir = 0;
+
+      stage.addEventListener('pointerdown', (e) => {
+        if (e.target.closest('button, a, canvas') || isAnimating) return;
+        startX = e.clientX;
+        dragDir = 0;
+      });
+
+      stage.addEventListener('pointermove', (e) => {
+        if (startX === null || isAnimating) return;
+        const dx = e.clientX - startX;
+        if (Math.abs(dx) < 10) return;
+
+        if (dx < 0 && current < pages.length - 1) {
+          dragDir = 1;
+          const progress = Math.min(1, Math.abs(dx) / 180);
+          flipLeaf.hidden = false;
+          flipLeaf.classList.add('is-dragging');
+          flipLeaf.style.transform = `rotateY(${-110 * progress}deg)`;
+        } else if (dx > 0 && current > 0) {
+          dragDir = -1;
+          const progress = Math.min(1, Math.abs(dx) / 180);
+          flipLeaf.hidden = false;
+          flipLeaf.classList.add('is-dragging');
+          flipLeaf.style.transform = `rotateY(${-110 * (1 - progress)}deg)`;
+        }
+      });
+
+      function endDrag(e) {
+        if (startX === null) return;
+        const dx = e.clientX - startX;
+        startX = null;
+        if (dragDir === 0) return;
+
+        const complete = Math.abs(dx) > 55;
+        isAnimating = true;
+        flipLeaf.classList.remove('is-dragging');
+
+        if (dragDir === 1) {
+          flipLeaf.style.transform = complete ? 'rotateY(-110deg)' : 'rotateY(0deg)';
+          setTimeout(() => {
+            if (complete) { current = Math.min(pages.length - 1, current + 1); updateUI(); }
+            flipLeaf.hidden = true;
+            isAnimating = false;
+          }, 350);
+        } else {
+          flipLeaf.style.transform = complete ? 'rotateY(0deg)' : 'rotateY(-110deg)';
+          setTimeout(() => {
+            if (complete) { current = Math.max(0, current - 1); updateUI(); }
+            flipLeaf.hidden = true;
+            isAnimating = false;
+          }, 350);
+        }
+        dragDir = 0;
+      }
+
+      stage.addEventListener('pointerup', endDrag);
+      stage.addEventListener('pointercancel', endDrag);
+
+      // Mobile Canvas Lab
+      const canvas = document.getElementById('mobile-lab-canvas');
+      if (canvas) {
+        const ctx = canvas.getContext('2d');
+        let pointer = { x: 0.5, y: 0.5 };
+        let t = 0;
+        function resize() {
+          const rect = canvas.getBoundingClientRect();
+          if (rect.width > 0 && rect.height > 0) {
+            canvas.width = rect.width * (window.devicePixelRatio || 1);
+            canvas.height = rect.height * (window.devicePixelRatio || 1);
+          }
+        }
+        resize();
+        window.addEventListener('resize', resize);
+        canvas.addEventListener('pointermove', (e) => {
+          const rect = canvas.getBoundingClientRect();
+          pointer.x = (e.clientX - rect.left) / rect.width;
+          pointer.y = (e.clientY - rect.top) / rect.height;
+        });
+        function draw() {
+          t += 0.03;
+          const w = canvas.width;
+          const h = canvas.height;
+          ctx.clearRect(0, 0, w, h);
+          for (let i = 0; i < 4; i++) {
+            ctx.beginPath();
+            ctx.strokeStyle = i % 2 === 0 ? 'rgba(0, 101, 44, 0.55)' : 'rgba(234, 88, 12, 0.5)';
+            ctx.lineWidth = 2;
+            for (let x = 0; x <= w; x += 6) {
+              const nx = x / w;
+              const y = h * 0.5 + Math.sin(nx * 5 + t + i * 0.8 + pointer.x * 3) * (14 + i * 6);
+              if (x === 0) ctx.moveTo(x, y);
+              else ctx.lineTo(x, y);
+            }
+            ctx.stroke();
+          }
+          requestAnimationFrame(draw);
+        }
+        draw();
+      }
+
+      updateUI();
+    })();
+  </script>
+
+
+<div data-snapdom-internal id="snapdom-sandbox" data-snapdom-sandbox="true" aria-hidden="true" style="position: absolute; left: -9999px; top: -9999px; width: 0px; height: 0px; overflow: hidden;"></div></body></html>

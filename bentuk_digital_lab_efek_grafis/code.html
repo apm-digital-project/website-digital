@@ -1,0 +1,436 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab Efek Grafis Interaktif — APM Digital</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#EA580C',
+        'brand-green': '#15803D',
+        'mint-mist': '#F2F7F5',
+        'light-primary': '#00652C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#15803D',
+        'light-on-primary-container': '#D3FFD5',
+        'light-secondary': '#A73A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD651E',
+        'light-on-secondary-container': '#571A00',
+        'light-tertiary': '#97344A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B64C62',
+        'light-on-tertiary-container': '#FFF1F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF2',
+        'light-on-background': '#181D17',
+        'light-surface': '#F6FBF2',
+        'light-surface-dim': '#D6DCD3',
+        'light-surface-bright': '#F6FBF2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5EC',
+        'light-surface-container': '#EAEFE6',
+        'light-surface-container-high': '#E4EAE1',
+        'light-surface-container-highest': '#DFE4DB',
+        'light-on-surface': '#181D17',
+        'light-surface-variant': '#DAE6D7',
+        'light-on-surface-variant': '#3F493F',
+        'light-outline': '#6F7A6E',
+        'light-outline-variant': '#BECABC',
+        'light-inverse-surface': '#2C322C',
+        'light-inverse-on-surface': '#EDF2E9',
+        'light-inverse-primary': '#79DB8D',
+        'dark-primary': '#79DB8D',
+        'dark-on-primary': '#003916',
+        'dark-primary-container': '#15803D',
+        'dark-on-primary-container': '#D3FFD5',
+        'dark-secondary': '#FFB599',
+        'dark-on-secondary': '#5A1C00',
+        'dark-secondary-container': '#F66018',
+        'dark-on-secondary-container': '#320C00',
+        'dark-tertiary': '#FFB2BD',
+        'dark-on-tertiary': '#630A25',
+        'dark-tertiary-container': '#B64C62',
+        'dark-on-tertiary-container': '#FFF1F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1510',
+        'dark-on-background': '#DFE4DB',
+        'dark-surface': '#0F1510',
+        'dark-surface-dim': '#0F1510',
+        'dark-surface-bright': '#353B34',
+        'dark-surface-container-lowest': '#0A0F0A',
+        'dark-surface-container-low': '#181D17',
+        'dark-surface-container': '#1B211B',
+        'dark-surface-container-high': '#262B26',
+        'dark-surface-container-highest': '#313630',
+        'dark-on-surface': '#DFE4DB',
+        'dark-surface-variant': '#3F493F',
+        'dark-on-surface-variant': '#BECABC',
+        'dark-outline': '#889487',
+        'dark-outline-variant': '#3F493F',
+        'dark-inverse-surface': '#DFE4DB',
+        'dark-inverse-on-surface': '#2C322C',
+        'dark-inverse-primary': '#006D30',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Unbounded"', 'sans-serif'],
+        'headline': ['"Unbounded"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Fira Code"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'graphic-morph': '400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'graphic-morph': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'graphic-morph': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface-container text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Magazine Masthead & Folio Bar -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest/95 border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-sm border-b border-light-outline-variant flex items-center justify-between gap-gutter-md">
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">EDISI 04 • RUBRIK LAB GRAFIS</span>
+        <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">MAJALAH DIGITAL • HAL. 02 / 04</span>
+      </div>
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="../landing-page/BentukDigital.html" class="inline-flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="30" height="30" rx="7" fill="#00652C"></rect>
+            <circle cx="26" cy="6.5" r="2.2" fill="#EA580C"></circle>
+            <path d="M5.5 21.5L8.5 11.5L11.5 21.5M6.7 18.2H10.3" stroke="#F6FBF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M14 21.5V11.5H17C18.6 11.5 19.5 12.4 19.5 13.9C19.5 15.4 18.6 16.3 17 16.3H14" stroke="#F6FBF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M22 21.5V11.5L24.5 16.5L27 11.5V21.5" stroke="#F6FBF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span class="font-headline text-title-md text-light-on-surface tracking-tight whitespace-nowrap" data-design-text-token="title-md">APM Digital</span>
+        </a>
+
+        <nav aria-label="Rubrik majalah" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="../landing-page/BentukDigital.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">01. Sampul</a>
+          <a href="#playground" class="font-body text-label-lg text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">02. Lab Grafis</a>
+          <a href="../portfolio/Portofolio.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">03. Portofolio</a>
+          <a href="../services/LayananPaket.html" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">04. Layanan</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm shrink-0">
+          <!-- COMPONENT: button-primary -->
+          <a href="https://wa.me/6287793887453?text=Halo%20APM%20Digital%2C%20saya%20ingin%20konsultasi%20efek%20grafis%20interaktif" target="_blank" rel="noopener noreferrer" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-gutter-sm rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change shrink-0">
+            <span class="font-body text-label-lg" data-design-text-token="label-lg">Konsultasi</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-6xl mx-auto my-gutter-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm overflow-hidden">
+      <section id="playground" class="px-page-margin py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md max-w-3xl">
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant w-fit">
+            <span class="w-2 h-2 rounded-full bg-accent" aria-hidden="true"></span>
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">LAB EFEK GRAFIS REAL-TIME</span>
+          </div>
+          <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+            Uji Mesin Visual Grafis Kami Secara Langsung.
+          </h1>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Atur pola geometri, kecepatan gerak, kepadatan partikel, dan palet warna untuk melihat bagaimana elemen visual merespons kursor di website Anda.
+          </p>
+        </div>
+
+        <!-- Interactive Stage + Control Panel -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Live Canvas Stage -->
+          <div class="lg:col-span-8 bg-light-surface-container-lowest border border-light-outline-variant rounded-xl overflow-hidden shadow-sm flex flex-col">
+            <div class="px-gutter-md py-gutter-sm bg-light-surface-container border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">KANVAS INTERAKTIF</span>
+              <span id="lab-telemetry" class="font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">60 FPS • MESH</span>
+            </div>
+            <div class="relative flex-1 min-h-96 bg-light-surface">
+              <canvas id="lab-canvas" class="w-full h-96 block cursor-crosshair"></canvas>
+            </div>
+          </div>
+
+          <!-- Controls Panel -->
+          <div class="lg:col-span-4 bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">KONTROL PARAMETER</span>
+                <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Kustomisasi Efek</h2>
+              </div>
+
+              <!-- Pattern Mode -->
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Pola Grafis</span>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <button type="button" data-pattern="mesh" class="lab-pattern-btn px-gutter-sm py-gutter-sm rounded bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change" data-design-text-token="label-sm">Jaring Kinetik</button>
+                  <button type="button" data-pattern="wave" class="lab-pattern-btn px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm transition-colors duration-state-change ease-state-change" data-design-text-token="label-sm">Gelombang</button>
+                  <button type="button" data-pattern="orbit" class="lab-pattern-btn px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm transition-colors duration-state-change ease-state-change" data-design-text-token="label-sm">Orbit Partikel</button>
+                  <button type="button" data-pattern="iso" class="lab-pattern-btn px-gutter-sm py-gutter-sm rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm transition-colors duration-state-change ease-state-change" data-design-text-token="label-sm">Kisi Isometrik</button>
+                </div>
+              </div>
+
+              <!-- Speed Slider -->
+              <label class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between">
+                  <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Kecepatan Gerak</span>
+                  <span id="speed-val" class="font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">1.0x</span>
+                </div>
+                <input id="speed-range" type="range" min="0.2" max="2.5" step="0.1" value="1.0" class="w-full accent-light-primary">
+              </label>
+
+              <!-- Accent Toggle -->
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Aksen Warna Dominan</span>
+                <div class="flex gap-gutter-sm">
+                  <button type="button" data-color="green" class="lab-color-btn flex-1 px-gutter-md py-gutter-sm rounded-full bg-light-primary text-light-on-primary font-label text-label-sm" data-design-text-token="label-sm">Hijau Hutan</button>
+                  <button type="button" data-color="orange" class="lab-color-btn flex-1 px-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-sm" data-design-text-token="label-sm">Oranye Hangat</button>
+                </div>
+              </div>
+            </div>
+
+            <a href="https://wa.me/6287793887453?text=Halo%20APM%20Digital%2C%20saya%20ingin%20menerapkan%20efek%20grafis%20interaktif%20ke%20proyek%20saya" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change ease-state-change">
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">Terapkan ke Proyek Saya</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Magazine Folio Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest">
+      <div class="max-w-6xl mx-auto px-page-margin py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <a href="../landing-page/BentukDigital.html" class="inline-flex items-center gap-gutter-sm font-body text-label-lg text-light-on-surface-variant hover:text-light-primary" data-design-text-token="label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          <span>01. Sampul</span>
+        </a>
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">APM DIGITAL • HAL. 02 / 04</span>
+        <a href="../portfolio/Portofolio.html" class="inline-flex items-center gap-gutter-sm font-body text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">
+          <span>Berikutnya: 03. Portofolio</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const canvas = document.getElementById('lab-canvas');
+      const telemetry = document.getElementById('lab-telemetry');
+      const speedRange = document.getElementById('speed-range');
+      const speedVal = document.getElementById('speed-val');
+      if (!canvas || !canvas.getContext) return;
+
+      const ctx = canvas.getContext('2d');
+      let pattern = 'mesh';
+      let speed = 1.0;
+      let colorMode = 'green';
+      let tick = 0;
+      let width = 0;
+      let height = 0;
+      let mouse = { x: -999, y: -999 };
+      const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      function resize() {
+        const rect = canvas.getBoundingClientRect();
+        width = rect.width || 640;
+        height = rect.height || 384;
+        canvas.width = width * (window.devicePixelRatio || 1);
+        canvas.height = height * (window.devicePixelRatio || 1);
+        ctx.setTransform(window.devicePixelRatio || 1, 0, 0, window.devicePixelRatio || 1, 0, 0);
+      }
+
+      function render() {
+        ctx.clearRect(0, 0, width, height);
+        tick += reducedMotion ? 0 : 0.025 * speed;
+
+        const primaryRgb = colorMode === 'green' ? '0, 101, 44' : '234, 88, 12';
+        const secondaryRgb = colorMode === 'green' ? '234, 88, 12' : '0, 101, 44';
+
+        const cols = 10;
+        const rows = 6;
+        const pts = [];
+        for (let i = 0; i <= cols; i++) {
+          for (let j = 0; j <= rows; j++) {
+            const bx = (i / cols) * (width - 60) + 30;
+            const by = (j / rows) * (height - 60) + 30;
+            let dx = 0;
+            let dy = 0;
+            if (pattern === 'mesh') {
+              dx = Math.sin(tick + i * 0.5 + j * 0.3) * 14;
+              dy = Math.cos(tick + i * 0.3 + j * 0.5) * 14;
+            } else if (pattern === 'wave') {
+              dx = Math.sin(tick * 1.3 + j * 0.6) * 20;
+              dy = Math.cos(tick * 1.3 + i * 0.5) * 16;
+            } else if (pattern === 'orbit') {
+              dx = Math.cos(tick + (i + j) * 0.7) * 22;
+              dy = Math.sin(tick + (i + j) * 0.7) * 22;
+            } else {
+              dx = ((i + j) % 2 === 0 ? 1 : -1) * Math.sin(tick) * 16;
+              dy = Math.cos(tick + i * 0.4) * 12;
+            }
+
+            const mdx = mouse.x - (bx + dx);
+            const mdy = mouse.y - (by + dy);
+            const dist = Math.sqrt(mdx * mdx + mdy * mdy);
+            if (dist < 140) {
+              const push = (140 - dist) / 140;
+              dx -= mdx * push * 0.28;
+              dy -= mdy * push * 0.28;
+            }
+
+            pts.push({ x: bx + dx, y: by + dy, accent: (i + j) % 4 === 0 });
+          }
+        }
+
+        ctx.lineWidth = 1.25;
+        for (let i = 0; i < pts.length; i++) {
+          for (let j = i + 1; j < pts.length; j++) {
+            const dx = pts[i].x - pts[j].x;
+            const dy = pts[i].y - pts[j].y;
+            const d2 = dx * dx + dy * dy;
+            if (d2 < 14000) {
+              const alpha = (1 - d2 / 14000) * 0.35;
+              ctx.strokeStyle = pts[i].accent ? `rgba(${secondaryRgb}, ${alpha})` : `rgba(${primaryRgb}, ${alpha})`;
+              ctx.beginPath();
+              ctx.moveTo(pts[i].x, pts[i].y);
+              ctx.lineTo(pts[j].x, pts[j].y);
+              ctx.stroke();
+            }
+          }
+        }
+
+        for (let i = 0; i < pts.length; i++) {
+          const p = pts[i];
+          ctx.fillStyle = p.accent ? `rgba(${secondaryRgb}, 0.85)` : `rgba(${primaryRgb}, 0.75)`;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.accent ? 4.5 : 3, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        if (!reducedMotion) requestAnimationFrame(render);
+      }
+
+      resize();
+      render();
+      window.addEventListener('resize', resize);
+
+      canvas.addEventListener('mousemove', function (e) {
+        const rect = canvas.getBoundingClientRect();
+        mouse.x = e.clientX - rect.left;
+        mouse.y = e.clientY - rect.top;
+      });
+      canvas.addEventListener('mouseleave', function () {
+        mouse.x = -999;
+        mouse.y = -999;
+      });
+
+      document.querySelectorAll('.lab-pattern-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          pattern = btn.getAttribute('data-pattern') || 'mesh';
+          if (telemetry) telemetry.textContent = `60 FPS • ${pattern.toUpperCase()}`;
+          document.querySelectorAll('.lab-pattern-btn').forEach(function (b) {
+            b.classList.remove('bg-light-primary', 'text-light-on-primary');
+            b.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          });
+          btn.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          btn.classList.add('bg-light-primary', 'text-light-on-primary');
+        });
+      });
+
+      document.querySelectorAll('.lab-color-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          colorMode = btn.getAttribute('data-color') || 'green';
+          document.querySelectorAll('.lab-color-btn').forEach(function (b) {
+            b.classList.remove('bg-light-primary', 'text-light-on-primary');
+            b.classList.add('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          });
+          btn.classList.remove('bg-light-surface-container-lowest', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+          btn.classList.add('bg-light-primary', 'text-light-on-primary');
+        });
+      });
+
+      if (speedRange && speedVal) {
+        speedRange.addEventListener('input', function () {
+          speed = parseFloat(speedRange.value) || 1.0;
+          speedVal.textContent = `${speed.toFixed(1)}x`;
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

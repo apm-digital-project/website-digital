@@ -1,0 +1,352 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ulasan Produk &amp; Layanan — APM Digital (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#EA580C',
+        'brand-green': '#15803D',
+        'mint-mist': '#F2F7F5',
+        'light-primary': '#00652C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#15803D',
+        'light-on-primary-container': '#D3FFD5',
+        'light-secondary': '#A73A00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FD651E',
+        'light-on-secondary-container': '#571A00',
+        'light-tertiary': '#97344A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B64C62',
+        'light-on-tertiary-container': '#FFF1F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF2',
+        'light-on-background': '#181D17',
+        'light-surface': '#F6FBF2',
+        'light-surface-dim': '#D6DCD3',
+        'light-surface-bright': '#F6FBF2',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5EC',
+        'light-surface-container': '#EAEFE6',
+        'light-surface-container-high': '#E4EAE1',
+        'light-surface-container-highest': '#DFE4DB',
+        'light-on-surface': '#181D17',
+        'light-surface-variant': '#DAE6D7',
+        'light-on-surface-variant': '#3F493F',
+        'light-outline': '#6F7A6E',
+        'light-outline-variant': '#BECABC',
+        'light-inverse-surface': '#2C322C',
+        'light-inverse-on-surface': '#EDF2E9',
+        'light-inverse-primary': '#79DB8D',
+        'dark-primary': '#79DB8D',
+        'dark-on-primary': '#003916',
+        'dark-primary-container': '#15803D',
+        'dark-on-primary-container': '#D3FFD5',
+        'dark-secondary': '#FFB599',
+        'dark-on-secondary': '#5A1C00',
+        'dark-secondary-container': '#F66018',
+        'dark-on-secondary-container': '#320C00',
+        'dark-tertiary': '#FFB2BD',
+        'dark-on-tertiary': '#630A25',
+        'dark-tertiary-container': '#B64C62',
+        'dark-on-tertiary-container': '#FFF1F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1510',
+        'dark-on-background': '#DFE4DB',
+        'dark-surface': '#0F1510',
+        'dark-surface-dim': '#0F1510',
+        'dark-surface-bright': '#353B34',
+        'dark-surface-container-lowest': '#0A0F0A',
+        'dark-surface-container-low': '#181D17',
+        'dark-surface-container': '#1B211B',
+        'dark-surface-container-high': '#262B26',
+        'dark-surface-container-highest': '#313630',
+        'dark-on-surface': '#DFE4DB',
+        'dark-surface-variant': '#3F493F',
+        'dark-on-surface-variant': '#BECABC',
+        'dark-outline': '#889487',
+        'dark-outline-variant': '#3F493F',
+        'dark-inverse-surface': '#DFE4DB',
+        'dark-inverse-on-surface': '#2C322C',
+        'dark-inverse-primary': '#006D30',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Unbounded"', 'sans-serif'],
+        'headline': ['"Unbounded"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Fira Code"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'graphic-morph': '400ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'graphic-morph': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'graphic-morph': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface-container text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile Magazine Masthead -->
+    <header class="sticky top-0 z-40 bg-light-surface-container-lowest/95 border-b border-light-outline-variant">
+      <div class="px-gutter-md py-gutter-xs border-b border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+        <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">EDISI 04 • ULASAN KLIEN</span>
+        <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">HAL. 06 / 06</span>
+      </div>
+      <div class="px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-sm">
+        <a href="../landing-page-mobile/BentukDigitalMobile.html" class="inline-flex items-center gap-gutter-sm rounded">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="1" y="1" width="30" height="30" rx="7" fill="#00652C"></rect>
+            <circle cx="26" cy="6.5" r="2.2" fill="#EA580C"></circle>
+            <path d="M5.5 21.5L8.5 11.5L11.5 21.5M6.7 18.2H10.3" stroke="#F6FBF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M14 21.5V11.5H17C18.6 11.5 19.5 12.4 19.5 13.9C19.5 15.4 18.6 16.3 17 16.3H14" stroke="#F6FBF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M22 21.5V11.5L24.5 16.5L27 11.5V21.5" stroke="#F6FBF2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span class="font-headline text-title-md text-light-on-surface tracking-tight whitespace-nowrap" data-design-text-token="title-md">APM Digital</span>
+        </a>
+        <a href="https://wa.me/6287793887453?text=Halo%20APM%20Digital%2C%20saya%20ingin%20konsultasi%20layanan%20AppWeb%20dan%20Mobile%20App" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg shrink-0 whitespace-nowrap" data-design-text-token="label-lg">Konsultasi</a>
+      </div>
+    </header>
+
+    <!-- Bounded Mobile Magazine Sheet -->
+    <main class="flex-1 mx-gutter-sm my-gutter-sm bg-light-surface-container-lowest border border-light-outline-variant shadow-sm overflow-hidden">
+
+      <!-- Cover Header -->
+      <section class="border-b border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-xl flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">SUARA KLIEN &amp; HASIL NYATA</span>
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">
+          Ulasan Layanan AppWeb &amp; Mobile.
+        </h1>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+          Penilaian langsung dari klien yang telah merilis produk digital bersama APM Digital.
+        </p>
+
+        <!-- Compact Metrics -->
+        <div class="grid grid-cols-2 gap-gutter-xs pt-gutter-sm">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded p-gutter-sm flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">RATING</span>
+            <p class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">4.9 / 5.0</p>
+          </div>
+          <div class="bg-light-primary text-light-on-primary rounded p-gutter-sm flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">RILIS TEPAT</span>
+            <p class="font-headline text-headline-md tabular-nums" data-design-text-token="headline-md">98% Proyek</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Filter Tabs -->
+      <section class="px-gutter-md pt-gutter-lg pb-gutter-sm">
+        <div role="tablist" aria-label="Filter ulasan layanan" class="grid grid-cols-3 gap-gutter-xs p-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant">
+          <button type="button" role="tab" aria-selected="true" data-filter="all" class="review-tab-mobile py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-body text-label-lg text-center whitespace-nowrap" data-design-text-token="label-lg">Semua (6)</button>
+          <button type="button" role="tab" aria-selected="false" data-filter="appweb" class="review-tab-mobile py-gutter-xs rounded-full text-light-on-surface-variant font-body text-label-lg text-center whitespace-nowrap" data-design-text-token="label-lg">AppWeb (4)</button>
+          <button type="button" role="tab" aria-selected="false" data-filter="mobile" class="review-tab-mobile py-gutter-xs rounded-full text-light-on-surface-variant font-body text-label-lg text-center whitespace-nowrap" data-design-text-token="label-lg">Mobile (2)</button>
+        </div>
+      </section>
+
+      <!-- Reviews Stack -->
+      <section class="px-gutter-md py-gutter-md flex flex-col gap-gutter-md">
+
+        <article data-category="appweb" class="review-card-mobile bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-primary" data-design-text-token="label-sm">LANDING PAGE</span>
+            <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">★ 5.0 / 5</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+            “Efek grafis kanvasnya halus banget bahkan di HP kelas menengah. Konversi pre-order kami naik 2x lipat di minggu pertama.”
+          </p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Raka Pratama • KopiRuang</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">+112%</span>
+          </div>
+        </article>
+
+        <article data-category="mobile" class="review-card-mobile bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary/10 border border-light-secondary/30 font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">KURIR &amp; GPS APP</span>
+            <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">★ 5.0 / 5</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+            “Pelacakan GPS real-time dan tanda tangan digital di kurir langsung memotong komplain salah kirim hampir ke nol.”
+          </p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Sinta M. • LacakLogistik</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">-84% KOMPLAIN</span>
+          </div>
+        </article>
+
+        <article data-category="appweb" class="review-card-mobile bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-primary" data-design-text-token="label-sm">TOKO ONLINE</span>
+            <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">★ 4.9 / 5</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+            “Integrasi QRIS dan Virtual Account langsung berjalan mulus. Halaman produk terbuka instan tanpa loading lama.”
+          </p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Dimas W. • PasarLokal</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">1,2 DTK MUAT</span>
+          </div>
+        </article>
+
+        <article data-category="mobile" class="review-card-mobile bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-secondary/10 border border-light-secondary/30 font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">EDUKASI APP</span>
+            <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">★ 5.0 / 5</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+            “Pemutar modul videonya responsif dan kuis interaktifnya rapi. Proses review di Play &amp; App Store juga didampingi.”
+          </p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Nadia K. • BelajarKilat</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">4.8 ★ STORE</span>
+          </div>
+        </article>
+
+        <article data-category="appweb" class="review-card-mobile bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-primary" data-design-text-token="label-sm">WEB APP SAAS</span>
+            <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">★ 4.9 / 5</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+            “Dasbor multi-cabang dengan grafik real-time dan ekspor laporan PDF sangat membantu tim keuangan kami.”
+          </p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Hendra G. • KasirKilat</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">18 CABANG</span>
+          </div>
+        </article>
+
+        <article data-category="appweb" class="review-card-mobile bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-sm shadow-sm">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-primary" data-design-text-token="label-sm">COMPANY PROFILE</span>
+            <span class="font-label text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">★ 4.8 / 5</span>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">
+            “Dengan biaya mulai paket dasar, kami dapat web portofolio bergaya majalah yang rapi dan mudah di-update lewat CMS.”
+          </p>
+          <div class="pt-gutter-xs border-t border-light-outline-variant flex items-center justify-between">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Tari L. • Arsiteka</span>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">&lt; 5 MENIT</span>
+          </div>
+        </article>
+
+      </section>
+    </main>
+
+    <!-- Mobile Magazine Folio Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="../catalog-mobile/KatalogProdukMobile.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-on-surface-variant" data-design-text-token="label-lg">
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
+        <span>05. Katalog</span>
+      </a>
+      <a href="../landing-page-mobile/BentukDigitalMobile.html" class="inline-flex items-center gap-gutter-xs font-body text-label-lg text-light-primary" data-design-text-token="label-lg">
+        <span>01. Sampul</span>
+        <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+      </a>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const tabs = document.querySelectorAll('.review-tab-mobile');
+      const cards = document.querySelectorAll('.review-card-mobile');
+
+      tabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const filter = tab.getAttribute('data-filter');
+          tabs.forEach((t) => {
+            const active = t === tab;
+            t.setAttribute('aria-selected', active ? 'true' : 'false');
+            if (active) {
+              t.classList.add('bg-light-primary', 'text-light-on-primary');
+              t.classList.remove('text-light-on-surface-variant');
+            } else {
+              t.classList.remove('bg-light-primary', 'text-light-on-primary');
+              t.classList.add('text-light-on-surface-variant');
+            }
+          });
+          cards.forEach((card) => {
+            const cat = card.getAttribute('data-category');
+            card.hidden = filter !== 'all' && cat !== filter;
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
